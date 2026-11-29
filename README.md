@@ -14,7 +14,7 @@ x install arrow
 
 ## Code insight
 
-Total: **1,020,301** lines of code across **3274** files in the top 5 languages.
+Total: **1,020,312** lines of code across **3274** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `apache-arrow-26.0.1` (2026-11-03)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 238
 
 ## Popularity
 
-- **Stars**: 17,365 · **Forks**: 4,506 · **Open issues**: 28,949 · **Contributors**: 1,393
+- **Stars**: 17,374 · **Forks**: 4,510 · **Open issues**: 28,952 · **Contributors**: 1,393
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 8097 · **Open PRs**: 480 · **Closed issues**: 27271 · **Open issues**: 1678 · **Commits**: 19595
+- **Releases**: 42 · **Merged PRs**: 8098 · **Open PRs**: 483 · **Closed issues**: 27272 · **Open issues**: 1680 · **Commits**: 19596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 81 | 118 | 65 | 130 | 152 |
-| last60d | 2026-09-29 | 4 | 177 | 185 | 152 | 192 | 276 |
-| 90d | 2026-08-30 | 4 | 303 | 232 | 243 | 235 | 441 |
-| last180d | 2026-06-01 | 8 | 655 | 318 | 565 | 345 | 860 |
-| 360d | 2025-12-03 | 14 | 1317 | 412 | 1194 | 536 | 1637 |
-| last720d | 2024-12-08 | 32 | 2537 | 451 | 2684 | 788 | 2611 |
+| 30d | 2026-10-30 | 2 | 74 | 116 | 63 | 123 | 113 |
+| last60d | 2026-09-30 | 4 | 171 | 187 | 145 | 192 | 232 |
+| 90d | 2026-08-31 | 4 | 294 | 233 | 236 | 237 | 405 |
+| last180d | 2026-06-02 | 8 | 651 | 321 | 562 | 346 | 838 |
+| 360d | 2025-12-04 | 14 | 1308 | 415 | 1185 | 536 | 1581 |
+| last720d | 2024-12-09 | 32 | 2528 | 454 | 2678 | 790 | 2612 |
 
 ## Release assets
 
@@ -317,4 +317,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:34:17Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:34Z._
