@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `apache-arrow-26.0.1` (2026-11-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 238
 
 ## Popularity
 
-- **Stars**: 17,422 · **Forks**: 4,525 · **Open issues**: 28,990 · **Contributors**: 1,400
+- **Stars**: 17,433 · **Forks**: 4,527 · **Open issues**: 28,995 · **Contributors**: 1,400
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 8125 · **Open PRs**: 491 · **Closed issues**: 27317 · **Open issues**: 1673 · **Commits**: 19623
+- **Releases**: 42 · **Merged PRs**: 8126 · **Open PRs**: 495 · **Closed issues**: 27319 · **Open issues**: 1676 · **Commits**: 19624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 83 | 119 | 72 | 123 | 147 |
-| last60d | 2026-10-05 | 4 | 182 | 188 | 160 | 194 | 266 |
-| 90d | 2026-09-05 | 4 | 297 | 237 | 251 | 243 | 439 |
-| last180d | 2026-06-07 | 8 | 662 | 329 | 578 | 353 | 872 |
-| 360d | 2025-12-09 | 14 | 1302 | 423 | 1180 | 544 | 1615 |
-| last720d | 2024-12-14 | 32 | 2538 | 461 | 2694 | 788 | 2617 |
+| 30d | 2026-11-05 | 0 | 80 | 120 | 71 | 124 | 148 |
+| last60d | 2026-10-06 | 3 | 180 | 192 | 159 | 195 | 267 |
+| 90d | 2026-09-06 | 4 | 297 | 240 | 252 | 246 | 440 |
+| last180d | 2026-06-08 | 8 | 660 | 330 | 579 | 355 | 873 |
+| 360d | 2025-12-10 | 14 | 1296 | 426 | 1176 | 547 | 1616 |
+| last720d | 2024-12-15 | 32 | 2538 | 465 | 2694 | 790 | 2618 |
 
 ## Release assets
 
@@ -317,4 +317,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:48:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:50:06Z._
