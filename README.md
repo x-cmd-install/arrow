@@ -14,13 +14,13 @@ x install arrow
 
 ## Code insight
 
-Total: **1,024,400** lines of code across **3281** files in the top 5 languages.
+Total: **1,024,684** lines of code across **3282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 538,837 | 77,317 | 93,879 | 1208 |
 | CHeader | 141,522 | 59,465 | 32,901 | 952 |
-| Python | 82,425 | 8,930 | 19,186 | 221 |
+| Python | 82,705 | 8,950 | 19,253 | 222 |
 | Ruby | 57,780 | 15,402 | 7,720 | 828 |
 | Cython | 51,623 | 1,895 | 8,172 | 72 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,504 · **Forks**: 4,538 · **Open issues**: 29,032 · **Contributors**: 1,405
+- **Stars**: 17,491 · **Forks**: 4,543 · **Open issues**: 29,041 · **Contributors**: 1,405
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 8156 · **Open PRs**: 491 · **Closed issues**: 27356 · **Open issues**: 1676 · **Commits**: 19654
+- **Releases**: 42 · **Merged PRs**: 8157 · **Open PRs**: 497 · **Closed issues**: 27357 · **Open issues**: 1684 · **Commits**: 19655
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 83 | 122 | 68 | 124 | 154 |
-| last60d | 2026-10-12 | 2 | 199 | 197 | 174 | 201 | 289 |
-| 90d | 2026-09-12 | 4 | 278 | 238 | 239 | 246 | 434 |
-| last180d | 2026-06-14 | 8 | 674 | 335 | 589 | 361 | 880 |
-| 360d | 2025-12-16 | 14 | 1271 | 417 | 1146 | 549 | 1606 |
-| last720d | 2024-12-21 | 32 | 2541 | 460 | 2697 | 794 | 2616 |
+| 30d | 2026-11-12 | 0 | 82 | 129 | 69 | 127 | 156 |
+| last60d | 2026-10-13 | 2 | 195 | 205 | 172 | 207 | 291 |
+| 90d | 2026-09-13 | 4 | 277 | 246 | 240 | 254 | 436 |
+| last180d | 2026-06-15 | 8 | 667 | 343 | 583 | 369 | 882 |
+| 360d | 2025-12-17 | 14 | 1265 | 423 | 1142 | 556 | 1608 |
+| last720d | 2024-12-22 | 32 | 2542 | 466 | 2696 | 802 | 2617 |
 
 ## Release assets
 
@@ -317,4 +317,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:11:21Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:40:54Z._
