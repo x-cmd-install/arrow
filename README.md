@@ -14,7 +14,7 @@ x install arrow
 
 ## Code insight
 
-Total: **1,026,761** lines of code across **3287** files in the top 5 languages.
+Total: **1,026,737** lines of code across **3287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,448 · **Forks**: 4,566 · **Open issues**: 29,075 · **Contributors**: 1,409
+- **Stars**: 17,452 · **Forks**: 4,569 · **Open issues**: 29,082 · **Contributors**: 1,410
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 8180 · **Open PRs**: 519 · **Closed issues**: 27389 · **Open issues**: 1686 · **Commits**: 19678
+- **Releases**: 43 · **Merged PRs**: 8181 · **Open PRs**: 530 · **Closed issues**: 27390 · **Open issues**: 1692 · **Commits**: 19679
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 76 | 136 | 67 | 119 | 154 |
-| last60d | 2026-10-19 | 3 | 197 | 217 | 169 | 211 | 300 |
-| 90d | 2026-09-19 | 5 | 280 | 259 | 244 | 265 | 427 |
-| last180d | 2026-06-21 | 9 | 668 | 364 | 581 | 381 | 874 |
-| 360d | 2025-12-23 | 15 | 1266 | 443 | 1139 | 564 | 1606 |
-| last720d | 2024-12-28 | 33 | 2553 | 488 | 2711 | 812 | 2630 |
+| 30d | 2026-11-19 | 1 | 76 | 146 | 67 | 121 | 155 |
+| last60d | 2026-10-20 | 3 | 194 | 222 | 167 | 214 | 301 |
+| 90d | 2026-09-20 | 5 | 280 | 269 | 246 | 270 | 428 |
+| last180d | 2026-06-22 | 9 | 666 | 375 | 580 | 386 | 875 |
+| 360d | 2025-12-24 | 15 | 1264 | 454 | 1140 | 569 | 1607 |
+| last720d | 2024-12-29 | 33 | 2553 | 499 | 2708 | 816 | 2630 |
 
 ## Release assets
 
@@ -317,4 +317,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:05:51Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:06:01Z._
