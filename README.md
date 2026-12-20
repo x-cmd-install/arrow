@@ -14,12 +14,12 @@ x install arrow
 
 ## Code insight
 
-Total: **1,026,737** lines of code across **3287** files in the top 5 languages.
+Total: **1,026,758** lines of code across **3287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 540,034 | 77,628 | 94,026 | 1210 |
-| CHeader | 142,054 | 59,575 | 32,973 | 954 |
+| CHeader | 142,075 | 59,576 | 32,973 | 954 |
 | Python | 83,003 | 8,975 | 19,294 | 223 |
 | Ruby | 57,780 | 15,402 | 7,720 | 828 |
 | Cython | 51,640 | 1,895 | 8,174 | 72 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `apache-arrow-27.0.0-rc0` (2026-11-03)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 238
 
 ## Popularity
 
-- **Stars**: 17,452 · **Forks**: 4,569 · **Open issues**: 29,082 · **Contributors**: 1,410
+- **Stars**: 17,456 · **Forks**: 4,569 · **Open issues**: 29,085 · **Contributors**: 1,410
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 8181 · **Open PRs**: 530 · **Closed issues**: 27390 · **Open issues**: 1692 · **Commits**: 19679
+- **Releases**: 43 · **Merged PRs**: 8183 · **Open PRs**: 531 · **Closed issues**: 27395 · **Open issues**: 1690 · **Commits**: 19681
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 76 | 146 | 67 | 121 | 155 |
-| last60d | 2026-10-20 | 3 | 194 | 222 | 167 | 214 | 301 |
-| 90d | 2026-09-20 | 5 | 280 | 269 | 246 | 270 | 428 |
-| last180d | 2026-06-22 | 9 | 666 | 375 | 580 | 386 | 875 |
-| 360d | 2025-12-24 | 15 | 1264 | 454 | 1140 | 569 | 1607 |
-| last720d | 2024-12-29 | 33 | 2553 | 499 | 2708 | 816 | 2630 |
+| 30d | 2026-11-20 | 1 | 74 | 143 | 63 | 120 | 122 |
+| last60d | 2026-10-21 | 3 | 192 | 215 | 164 | 211 | 277 |
+| 90d | 2026-09-21 | 5 | 280 | 269 | 246 | 271 | 406 |
+| last180d | 2026-06-23 | 9 | 666 | 376 | 579 | 388 | 848 |
+| 360d | 2025-12-25 | 15 | 1264 | 454 | 1140 | 569 | 1579 |
+| last720d | 2024-12-30 | 33 | 2551 | 500 | 2705 | 818 | 2632 |
 
 ## Release assets
 
@@ -317,4 +317,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:06:01Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:46:23Z._
