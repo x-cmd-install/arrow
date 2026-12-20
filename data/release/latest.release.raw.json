@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:e83bded3956276741ff95c7e2c9bc3fc0b9e4b7463a145aa521f91ca6ed36834",
-      "download_count": 274,
+      "download_count": 275,
       "created_at": "2026-11-03T08:49:37Z",
       "updated_at": "2026-11-03T08:49:37Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/almalinux-10-amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 156,
       "digest": "sha256:286e69ed24d1a6d7cd3abbf2199dc36b1a44ac47aeea54d32288023576627fb6",
-      "download_count": 271,
+      "download_count": 272,
       "created_at": "2026-11-03T08:49:37Z",
       "updated_at": "2026-11-03T08:49:37Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/almalinux-10-amd64.tar.gz.sha512"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 814940649,
       "digest": "sha256:f2eea575e256ac11d4da70f87a730f6cdbed67ae2b264e6ff191f81eeef6b50d",
-      "download_count": 225,
+      "download_count": 229,
       "created_at": "2026-11-03T08:49:38Z",
       "updated_at": "2026-11-03T08:50:11Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/almalinux-8-amd64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 17878878,
       "digest": "sha256:1dd1b6701d9de58a4ed82b107539682f46ef6b9e22747e18e03204125c05a987",
-      "download_count": 3344,
+      "download_count": 3446,
       "created_at": "2026-11-03T08:50:13Z",
       "updated_at": "2026-11-03T08:50:14Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/apache-arrow-26.0.1.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 9224192,
       "digest": "sha256:88483faaff08c563fe8f5343930683e8f178dfd486a68a8d78b9a10a6d108125",
-      "download_count": 574,
+      "download_count": 589,
       "created_at": "2026-11-03T08:49:37Z",
       "updated_at": "2026-11-03T08:49:38Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/Apache-Arrow-Flight-SQL-ODBC-26.0.1-win64.msi"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 548623797,
       "digest": "sha256:412da0721cd0945476406117660edfa10405cc56d8cb3daab858279e3ff8f4f4",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-11-03T08:50:23Z",
       "updated_at": "2026-11-03T08:50:48Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/debian-forky-amd64.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 540102659,
       "digest": "sha256:3963c03af51c1018407953dae3d79d504adda0ff8652c2f21182c2cc4491d103",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-11-03T08:50:28Z",
       "updated_at": "2026-11-03T08:50:52Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/debian-trixie-amd64.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 48110931,
       "digest": "sha256:3c9880e8a3a8dc427257ec39dd23978131996ae40edc57ef322563ea733ef2c4",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-11-03T08:50:49Z",
       "updated_at": "2026-11-03T08:50:51Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/docs.tar.gz"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 183,
       "digest": "sha256:6a55d4e919884b34041402153bf32aa5b26957104a0dc8d2969e5bb1785715a3",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-03T08:50:54Z",
       "updated_at": "2026-11-03T08:50:54Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl.sha512"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 55038406,
       "digest": "sha256:f71221bbc7707e3fad920d0478db9350791d4714ec445299ee0d56559fbc156c",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-11-03T08:51:05Z",
       "updated_at": "2026-11-03T08:51:08Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/pyarrow-26.0.1-cp313-cp313-manylinux_2_28_x86_64.whl"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:551d5036ab8a39b74831868717cc118c399d46b994d70971b1a66095fa8ff58d",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-03T08:51:10Z",
       "updated_at": "2026-11-03T08:51:11Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/pyarrow-26.0.1-cp314-cp314-manylinux_2_28_x86_64.whl.asc"
@@ -7339,7 +7339,7 @@
       "state": "uploaded",
       "size": 1237985,
       "digest": "sha256:93affcbd8a343e98dc19e9ec8fe17271ebf8fe98102d8b7454175074409f8b72",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-11-03T08:51:29Z",
       "updated_at": "2026-11-03T08:51:29Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/pyarrow-26.0.1.tar.gz"
@@ -7447,7 +7447,7 @@
       "state": "uploaded",
       "size": 28302870,
       "digest": "sha256:e6ae83de8f76af3a1afa8788aceea6b3fa85a13a8e2f035302919b2b610ca6e9",
-      "download_count": 555,
+      "download_count": 566,
       "created_at": "2026-11-03T08:51:30Z",
       "updated_at": "2026-11-03T08:51:31Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-darwin-arm64-26.0.1.zip"
@@ -7555,7 +7555,7 @@
       "state": "uploaded",
       "size": 29791541,
       "digest": "sha256:df94b5e99058c2eabdb17a2dd796825a8a582a45b8983cb80120e671917aaab0",
-      "download_count": 287,
+      "download_count": 292,
       "created_at": "2026-11-03T08:51:30Z",
       "updated_at": "2026-11-03T08:51:32Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-darwin-x86_64-26.0.1.zip"
@@ -7663,7 +7663,7 @@
       "state": "uploaded",
       "size": 47598153,
       "digest": "sha256:e2186be84ecf64082976a6551848c8c8d00c75b637709706238f662fe01a1246",
-      "download_count": 1444,
+      "download_count": 1458,
       "created_at": "2026-11-03T08:51:31Z",
       "updated_at": "2026-11-03T08:51:33Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-linux-arm64-26.0.1.zip"
@@ -7771,7 +7771,7 @@
       "state": "uploaded",
       "size": 47351691,
       "digest": "sha256:0905e7c803371b674fd3118a803f0768fcd904366abcc333d27208744cf3932d",
-      "download_count": 41122,
+      "download_count": 41734,
       "created_at": "2026-11-03T08:51:31Z",
       "updated_at": "2026-11-03T08:51:33Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-linux-x86_64-26.0.1.zip"
@@ -7843,7 +7843,7 @@
       "state": "uploaded",
       "size": 165,
       "digest": "sha256:b160a6890e6fcff172626d45f5417f1feb94aa878d26da9481e736f38f50f8ed",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-11-03T08:51:32Z",
       "updated_at": "2026-11-03T08:51:32Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-linux-x86_64-26.0.1.zip.sha512"
@@ -7879,7 +7879,7 @@
       "state": "uploaded",
       "size": 31027116,
       "digest": "sha256:b217bb87697659a922b266af5b9dfafb3baf7a17f3623fa1e0a0aefe072a0ca3",
-      "download_count": 7184,
+      "download_count": 7230,
       "created_at": "2026-11-03T08:51:32Z",
       "updated_at": "2026-11-03T08:51:33Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/r-libarrow-windows-x86_64-26.0.1.zip"
@@ -8203,7 +8203,7 @@
       "state": "uploaded",
       "size": 413502248,
       "digest": "sha256:003be1195b37fdaa77e53ca25c557dbc9e0ea82347c4b259f86785f54de3da50",
-      "download_count": 46,
+      "download_count": 49,
       "created_at": "2026-11-03T08:51:34Z",
       "updated_at": "2026-11-03T08:51:59Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-26.0.1/ubuntu-noble-amd64.tar.gz"
