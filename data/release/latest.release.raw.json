@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:4752f9ccb3cbc5ee2d96103f6f41b126354aa22fb0735ad3b0bb3e04ccea9df4",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 156,
       "digest": "sha256:5eb17b89ffcae230463f9c16d733cbf53299b66b3dc2dab6203b51e85b60157a",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha512"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 506658855,
       "digest": "sha256:9fe57bf543a207b0ddfb5304edcb8616805d49108b8e60da2006b5ea522cc63f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T09:45:14Z",
       "updated_at": "2026-12-21T09:45:53Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-9-amd64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 18152117,
       "digest": "sha256:ba2fa116c48f99f16566729bdf9f97da38b639916ba1c6988abbb51915f4f33e",
-      "download_count": 9,
+      "download_count": 19,
       "created_at": "2026-12-21T09:45:59Z",
       "updated_at": "2026-12-21T09:46:01Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/apache-arrow-27.0.0.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 9449472,
       "digest": "sha256:aa2b423cd5b0af5c08f82d53424059d6b89876556af902a8bafd8f505b06e078",
-      "download_count": 12,
+      "download_count": 29,
       "created_at": "2026-12-21T09:46:02Z",
       "updated_at": "2026-12-21T09:46:04Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/Apache-Arrow-Flight-SQL-ODBC-27.0.0-win64.msi"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 38826891,
       "digest": "sha256:912a7721609b30a51d942446219d7c7af3fd1e8b11fe0b0de934c98f1f58430b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-21T09:47:34Z",
       "updated_at": "2026-12-21T09:47:37Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-macosx_12_0_arm64.whl"
@@ -7339,7 +7339,7 @@
       "state": "uploaded",
       "size": 1334643,
       "digest": "sha256:5566bb16fb1806a440641c263b24cbd1c64fcda29f5f0d4ee625aee3201c27e1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T09:48:13Z",
       "updated_at": "2026-12-21T09:48:14Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0.tar.gz"
@@ -7447,7 +7447,7 @@
       "state": "uploaded",
       "size": 28912608,
       "digest": "sha256:3c85b75946798f222f349e9b5b194d71d6e4fffa944528120b4194d2cee69d6a",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-21T09:48:14Z",
       "updated_at": "2026-12-21T09:48:16Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-darwin-arm64-27.0.0.zip"
@@ -7555,7 +7555,7 @@
       "state": "uploaded",
       "size": 32091605,
       "digest": "sha256:65412b95481b4e9c5cdeaf2a0338309f3871c503e34f0df276244ca24b2cdcd4",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-21T09:48:15Z",
       "updated_at": "2026-12-21T09:48:17Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-darwin-x86_64-27.0.0.zip"
@@ -7663,7 +7663,7 @@
       "state": "uploaded",
       "size": 47928360,
       "digest": "sha256:dade55f45a56e85f2674f8e78735dc7a2c4e76d3757db986ad27b58dd34288bf",
-      "download_count": 13,
+      "download_count": 18,
       "created_at": "2026-12-21T09:48:16Z",
       "updated_at": "2026-12-21T09:48:20Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-linux-arm64-27.0.0.zip"
@@ -7771,7 +7771,7 @@
       "state": "uploaded",
       "size": 47601515,
       "digest": "sha256:448fdb6f68377d1111122ea57fdd08978c37290b81ba70433d104253c8b87d3e",
-      "download_count": 35,
+      "download_count": 54,
       "created_at": "2026-12-21T09:48:17Z",
       "updated_at": "2026-12-21T09:48:20Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-linux-x86_64-27.0.0.zip"
@@ -7879,7 +7879,7 @@
       "state": "uploaded",
       "size": 40948464,
       "digest": "sha256:f24b6a5ff82da960b348aa0e142578a61475ee4d5318bc6f250392402a3ea9ba",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-21T09:48:18Z",
       "updated_at": "2026-12-21T09:48:20Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-windows-arm64-rtools45-27.0.0.zip"
@@ -7987,7 +7987,7 @@
       "state": "uploaded",
       "size": 31398100,
       "digest": "sha256:342f39c113df0b66e484ff1a449b0521b352e06b83c0d562fd0481d9b1d5acaa",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-21T09:48:19Z",
       "updated_at": "2026-12-21T09:48:21Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-windows-x86_64-rtools40-27.0.0.zip"
@@ -8095,7 +8095,7 @@
       "state": "uploaded",
       "size": 40397244,
       "digest": "sha256:f9bd3111b897968e1313ec51302f2cebadcf0e8be66639d444de59685c70ac9b",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-21T09:48:20Z",
       "updated_at": "2026-12-21T09:48:23Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-windows-x86_64-rtools45-27.0.0.zip"
