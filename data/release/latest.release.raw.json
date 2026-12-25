@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:4752f9ccb3cbc5ee2d96103f6f41b126354aa22fb0735ad3b0bb3e04ccea9df4",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 156,
       "digest": "sha256:5eb17b89ffcae230463f9c16d733cbf53299b66b3dc2dab6203b51e85b60157a",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha512"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 18152117,
       "digest": "sha256:ba2fa116c48f99f16566729bdf9f97da38b639916ba1c6988abbb51915f4f33e",
-      "download_count": 61,
+      "download_count": 69,
       "created_at": "2026-12-21T09:45:59Z",
       "updated_at": "2026-12-21T09:46:01Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/apache-arrow-27.0.0.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:5565a3f915058b6e12ee51f7299ea79bda1dafd724895a6f28ac7e3d7e83b94a",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-21T09:46:00Z",
       "updated_at": "2026-12-21T09:46:01Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/apache-arrow-27.0.0.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 9449472,
       "digest": "sha256:aa2b423cd5b0af5c08f82d53424059d6b89876556af902a8bafd8f505b06e078",
-      "download_count": 36,
+      "download_count": 43,
       "created_at": "2026-12-21T09:46:02Z",
       "updated_at": "2026-12-21T09:46:04Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/Apache-Arrow-Flight-SQL-ODBC-27.0.0-win64.msi"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 33987568,
       "digest": "sha256:0e747d09188e3c52b6f796e6d54560700aab2b446887b0f0f6beb31fe602d008",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T09:46:02Z",
       "updated_at": "2026-12-21T09:46:05Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/arrow_flight_sql_odbc.dll"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 551383165,
       "digest": "sha256:d740820c776bfa23729ae7d1538cf5e582b4959071cb0c4ee623b0cafd66c343",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T09:46:21Z",
       "updated_at": "2026-12-21T09:46:58Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/debian-trixie-amd64.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 47770564,
       "digest": "sha256:7386f8fa5370fa68ac7fa76678aa31c9c29a3fb906523b01386823b0cd493cae",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T09:46:56Z",
       "updated_at": "2026-12-21T09:47:00Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/docs.tar.gz"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 62708021,
       "digest": "sha256:b7c4215d1230d7af4f53c88010bd94a30d91c5b6fc75b4e2dbc49dd366e9fd69",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-21T09:47:20Z",
       "updated_at": "2026-12-21T09:47:29Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp312-cp312-manylinux_2_28_x86_64.whl"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 30076714,
       "digest": "sha256:8710545f7422c83fffd6e94483ecbdfb9e88d8dbf66c09aa6ba69c8d5c152f24",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-21T09:47:23Z",
       "updated_at": "2026-12-21T09:47:25Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp312-cp312-win_amd64.whl"
@@ -7771,7 +7771,7 @@
       "state": "uploaded",
       "size": 47601515,
       "digest": "sha256:448fdb6f68377d1111122ea57fdd08978c37290b81ba70433d104253c8b87d3e",
-      "download_count": 72,
+      "download_count": 74,
       "created_at": "2026-12-21T09:48:17Z",
       "updated_at": "2026-12-21T09:48:20Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-linux-x86_64-27.0.0.zip"
@@ -8095,7 +8095,7 @@
       "state": "uploaded",
       "size": 40397244,
       "digest": "sha256:f9bd3111b897968e1313ec51302f2cebadcf0e8be66639d444de59685c70ac9b",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-21T09:48:20Z",
       "updated_at": "2026-12-21T09:48:23Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-windows-x86_64-rtools45-27.0.0.zip"
@@ -8203,7 +8203,7 @@
       "state": "uploaded",
       "size": 436462378,
       "digest": "sha256:f26ca9cc47cf6e8cea002950f1630fea6630e1179580a553685e34a9785bc474",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T09:48:21Z",
       "updated_at": "2026-12-21T09:49:09Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/ubuntu-jammy-amd64.tar.gz"
@@ -8826,8 +8826,8 @@
   "body": "Release Notes URL: https://arrow.apache.org/release/27.0.0.html",
   "reactions": {
     "url": "https://api.github.com/repos/apache/arrow/releases/490984450/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 2,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
