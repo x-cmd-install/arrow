@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:4752f9ccb3cbc5ee2d96103f6f41b126354aa22fb0735ad3b0bb3e04ccea9df4",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 156,
       "digest": "sha256:5eb17b89ffcae230463f9c16d733cbf53299b66b3dc2dab6203b51e85b60157a",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-21T09:45:10Z",
       "updated_at": "2026-12-21T09:45:10Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/almalinux-10-amd64.tar.gz.sha512"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 9449472,
       "digest": "sha256:aa2b423cd5b0af5c08f82d53424059d6b89876556af902a8bafd8f505b06e078",
-      "download_count": 43,
+      "download_count": 48,
       "created_at": "2026-12-21T09:46:02Z",
       "updated_at": "2026-12-21T09:46:04Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/Apache-Arrow-Flight-SQL-ODBC-27.0.0-win64.msi"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:3dadd5d9a9ea126dfbad2b7995f1fb137f9ec931997e5b27ac672d902e039b1b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T09:47:34Z",
       "updated_at": "2026-12-21T09:47:34Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-macosx_12_0_arm64.whl.asc"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:e8c2e7fa3511401eb1b032224e4c6804528be460df942d8721683f506280fc6b",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-21T09:47:37Z",
       "updated_at": "2026-12-21T09:47:37Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl.asc"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 184,
       "digest": "sha256:8911061430dbb55da7f396d83fce6a2cbddeb2a0f2b3db6c8903affc2f9dd75e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-21T09:47:37Z",
       "updated_at": "2026-12-21T09:47:38Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-manylinux_2_28_aarch64.whl.sha512"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:f14c2ae1da8bd77e30c167f1f3d6feb6984ccd7579d649b809053ce216afce2e",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-21T09:47:39Z",
       "updated_at": "2026-12-21T09:47:39Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-musllinux_1_2_aarch64.whl.asc"
@@ -4999,7 +4999,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:8d20e64b37b666f592c62630fa17826fee39559df67537722888fed36862d9cb",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T09:47:53Z",
       "updated_at": "2026-12-21T09:47:53Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-win_amd64.whl.asc"
@@ -5035,7 +5035,7 @@
       "state": "uploaded",
       "size": 171,
       "digest": "sha256:3bb1ee0888ba831541d9d69f6213831bda00c5d779775d770c2e9a1bc80c04d1",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-21T09:47:53Z",
       "updated_at": "2026-12-21T09:47:54Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0-cp314-cp314-win_amd64.whl.sha512"
@@ -7339,7 +7339,7 @@
       "state": "uploaded",
       "size": 1334643,
       "digest": "sha256:5566bb16fb1806a440641c263b24cbd1c64fcda29f5f0d4ee625aee3201c27e1",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-21T09:48:13Z",
       "updated_at": "2026-12-21T09:48:14Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0.tar.gz"
@@ -7375,7 +7375,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:a04d52c0dd41311833209f9c7d36fd76b8efd758f517cb846092cf11c55d4ee8",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-21T09:48:13Z",
       "updated_at": "2026-12-21T09:48:13Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/pyarrow-27.0.0.tar.gz.asc"
@@ -7771,7 +7771,7 @@
       "state": "uploaded",
       "size": 47601515,
       "digest": "sha256:448fdb6f68377d1111122ea57fdd08978c37290b81ba70433d104253c8b87d3e",
-      "download_count": 74,
+      "download_count": 77,
       "created_at": "2026-12-21T09:48:17Z",
       "updated_at": "2026-12-21T09:48:20Z",
       "browser_download_url": "https://github.com/apache/arrow/releases/download/apache-arrow-27.0.0/r-libarrow-linux-x86_64-27.0.0.zip"
