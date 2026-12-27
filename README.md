@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,474 · **Forks**: 4,601 · **Open issues**: 29,108 · **Contributors**: 1,413
+- **Stars**: 17,477 · **Forks**: 4,604 · **Open issues**: 29,108 · **Contributors**: 1,413
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 8197 · **Open PRs**: 555 · **Closed issues**: 27463 · **Open issues**: 1645 · **Commits**: 19698
+- **Releases**: 44 · **Merged PRs**: 8197 · **Open PRs**: 558 · **Closed issues**: 27463 · **Open issues**: 1645 · **Commits**: 19698
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 63 | 144 | 48 | 114 | 142 |
-| last60d | 2026-10-27 | 4 | 175 | 229 | 150 | 215 | 297 |
-| 90d | 2026-09-27 | 6 | 274 | 290 | 242 | 277 | 426 |
-| last180d | 2026-06-29 | 10 | 658 | 400 | 573 | 399 | 868 |
-| 360d | 2025-12-31 | 16 | 1251 | 477 | 1136 | 576 | 1599 |
-| last720d | 2025-01-05 | 34 | 2546 | 524 | 2714 | 812 | 2631 |
+| 30d | 2026-11-27 | 2 | 59 | 144 | 47 | 113 | 96 |
+| last60d | 2026-10-28 | 4 | 172 | 230 | 148 | 214 | 260 |
+| 90d | 2026-09-28 | 6 | 271 | 292 | 240 | 274 | 375 |
+| last180d | 2026-06-30 | 10 | 648 | 403 | 562 | 398 | 818 |
+| 360d | 2026-01-01 | 16 | 1249 | 480 | 1134 | 576 | 1560 |
+| last720d | 2025-01-06 | 34 | 2542 | 527 | 2711 | 812 | 2629 |
 
 ## Release assets
 
@@ -323,4 +323,4 @@ Install metadata for arrow lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:01:56Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:48:30Z._
